@@ -16,7 +16,7 @@ A collection of common utility functions used across all our
 Install from npm:
 
 ```bash
-yarn add @bigbinary/neeto-cist@latest
+yarn add @neetohq/neeto-cist@latest
 ```
 
 Install the peer dependencies:
@@ -27,10 +27,10 @@ yarn add ramda
 
 ## Usage
 
-You can import all functions from `@bigbinary/neeto-cist`.
+You can import all functions from `@neetohq/neeto-cist`.
 
 ```js
-import { slugify } from "@bigbinary/neeto-cist";
+import { slugify } from "@neetohq/neeto-cist";
 ```
 
 Exports several general utility functions that are used throughout neeto

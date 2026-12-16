@@ -1,4 +1,4 @@
-// eslint-disable-next-line @bigbinary/neeto/no-dangling-constants
+// eslint-disable-next-line @neetohq/neeto/no-dangling-constants
 const VALID_ENVIRONMENTS = ["development", "test", "production"];
 
 module.exports = function (api) {
@@ -35,7 +35,7 @@ module.exports = function (api) {
         "@babel/preset-react",
         { development: isDevelopmentEnv || isTestEnv, runtime: "automatic" },
       ],
-      "@bigbinary/neeto",
+      "@neetohq/neeto",
     ].filter(Boolean),
     plugins: [
       "preval",

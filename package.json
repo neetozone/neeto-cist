@@ -1,11 +1,14 @@
 {
-  "name": "@bigbinary/neeto-cist",
-  "version": "1.0.17",
+  "name": "@neetohq/neeto-cist",
+  "version": "9.0.0",
   "main": "./index.cjs.js",
   "module": "./index.mjs",
   "description": "A package encapsulating common utility functions used across neeto products",
   "repository": "git@github.com:bigbinary/neeto-cist.git",
   "license": "apache-2.0",
+  "publishConfig": {
+    "access": "restricted"
+  },
   "bin": {
     "dead-code-eliminator": "./configs/scripts/dead-code-eliminator/index.js",
     "remove-unused-translation-keys": "./configs/scripts/remove-unused-translation-keys/index.js"
@@ -52,9 +55,9 @@
     "@babel/preset-typescript": "^7.18.6",
     "@babel/runtime": "^7.19.0",
     "@babel/types": "^7.20.7",
-    "@bigbinary/babel-preset-neeto": "^1.0.7",
-    "@bigbinary/neeto-cist": "^1.0.5",
     "@honeybadger-io/react": "2.0.1",
+    "@neetohq/babel-preset-neeto": "npm:@bigbinary/babel-preset-neeto@^1.0.7",
+    "@neetohq/neeto-cist": "npm:@bigbinary/neeto-cist@^1.0.5",
     "@rollup/plugin-alias": "^3.1.9",
     "@rollup/plugin-babel": "^6.0.4",
     "@rollup/plugin-commonjs": "^22.0.0",
