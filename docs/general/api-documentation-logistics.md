@@ -2,7 +2,7 @@
 
 We offer a meticulously organized API documentation to support developers in
 enhancing their comprehension of the functionalities available within the
-`@bigbinary/neeto-cist` package. This documentation serves the dual
+`@neetohq/neeto-cist` package. This documentation serves the dual
 purpose of generating [JSDocs](https://jsdoc.app/), underscoring the importance
 of upholding a uniform format.
 
