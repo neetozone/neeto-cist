@@ -1048,11 +1048,6 @@
   resolved "https://registry.yarnpkg.com/@bcoe/v8-coverage/-/v8-coverage-0.2.3.tgz#75a2e8b51cb758a7553d6804a5932d7aace75c39"
   integrity sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==
 
-"@bigbinary/neeto-cist@^1.0.4":
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/@bigbinary/neeto-cist/-/neeto-cist-1.0.5.tgz#726e13f9bacb67d407532be51469dadf05bcf55a"
-  integrity sha512-XCpCLhu7lw2A978YlkgWs32gGISmRT039WPYlLSbOe1fmIecyQetS1VijE4fOfvhYbMzIvD2dsMRO2XsZ7xoUQ==
-
 "@eslint-community/eslint-utils@^4.2.0":
   version "4.4.0"
   resolved "https://registry.yarnpkg.com/@eslint-community/eslint-utils/-/eslint-utils-4.4.0.tgz#a23514e8fb9af1269d5f7788aa556798d61c6b59"
@@ -1379,18 +1374,18 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@neetohq/babel-preset-neeto@npm:@bigbinary/babel-preset-neeto@^1.0.7":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@bigbinary/babel-preset-neeto/-/babel-preset-neeto-1.2.0.tgz#3f7ce695248a469bbcd592f21efd7724fd483d27"
-  integrity sha512-OCdHcx/xcgNMLLAhPGvPkVr65/3iEyHK7uuKzcXx1RTRQ6Sy4uN4Z+hO4P1Ki991jArwOpWyEOI/eI5CjCxctA==
+"@neetohq/babel-preset-neeto@^10.0.1":
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/@neetohq/babel-preset-neeto/-/babel-preset-neeto-10.0.1.tgz#5ee7edcf04bc71e619de965157b4147216ca260d"
+  integrity sha512-hjsbqxz1o1AZ9i2gQGEgd9A2aXiiHJDCBbpjUMs9mKLuSUxI+ANpPQ4YG19U1i1atxrrQTg7Y/HySEk3OpMaQQ==
   dependencies:
-    "@bigbinary/neeto-cist" "^1.0.4"
+    "@neetohq/neeto-cist" "10.0.0"
     ramda "^0.29.0"
 
-"@neetohq/neeto-cist@npm:@bigbinary/neeto-cist@^1.0.5":
-  version "1.0.17"
-  resolved "https://registry.yarnpkg.com/@bigbinary/neeto-cist/-/neeto-cist-1.0.17.tgz#bcdedc78825a1bbbe462ea14ffd74642c956362f"
-  integrity sha512-A0SgQFZYZKLyj6ygnc/yU1UST7PSAC6Qg44guOzyFnwmc3ZqvBBETXNkYxctg7A54nfpE67MQaF3iNovX2vnZw==
+"@neetohq/neeto-cist@10.0.0", "@neetohq/neeto-cist@^10.0.0":
+  version "10.0.0"
+  resolved "https://registry.yarnpkg.com/@neetohq/neeto-cist/-/neeto-cist-10.0.0.tgz#b3dfd812af5517b915ae6527650d695fcb0d3426"
+  integrity sha512-t6N1QWvoR4wx7lAtzU04QhcqW+t1Lvow7/OGwkt0MV988ksu7z5UP+v1pDZBbn7vl4gsrmhZnInzdjoE4YIV8Q==
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
