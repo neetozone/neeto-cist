@@ -19,8 +19,8 @@ bump_package() {
 }
 
 raise_pr() {
-  git config user.name "neetobot"
-  git config user.email "unnikrishnan.kp+neetobot@bigbinary.com"
+  git config user.name "neetoci[bot]"
+  git config user.email "140533707+neetoci[bot]@users.noreply.github.com"
   git config core.hooksPath /dev/null
   git push origin --delete bump-version || true
   git checkout -b bump-version
